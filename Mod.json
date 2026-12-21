@@ -1,0 +1,13 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "android": "2.2091" },
+  "id": "user.quickbuttons",
+  "name": "QuickButtons",
+  "version": "v1.0.0",
+  "developer": "user",
+  "description": "On-screen quick buttons: restart, pause, practice, checkpoints.",
+  "settings": {
+    "opacity": { "type": "float", "name": "Opacity", "default": 0.5, "min": 0.1, "max": 1.0 },
+    "scale":   { "type": "float", "name": "Scale",   "default": 0.8, "min": 0.4, "max": 1.5 }
+  }
+} 
